@@ -67,7 +67,7 @@ onBeforeUnmount(() => {
         </div>
 
         <button
-          class="grid size-12 place-items-center rounded-full border border-white/20 lg:hidden"
+          class="grid size-12 place-items-center rounded-full border text-forest-900 border-green-800 lg:hidden"
           type="button"
           :aria-expanded="isOpen"
           aria-controls="mobile-navigation"
