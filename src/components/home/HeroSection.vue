@@ -9,18 +9,20 @@ import { siteConfig } from "../../config/site";
 <template>
   <section
     id="inicio"
-    class="relative flex min-h-[720px] items-end overflow-hidden bg-forest-950 pt-24 text-white lg:min-h-[min(900px,100svh)]"
+    class="relative isolate flex min-h-[720px] items-end overflow-hidden bg-forest-950 pt-24 text-white lg:min-h-[min(900px,100svh)]"
   >
     <img
       :src="heroImage"
       alt="Costa serena con dunas y vegetación junto al mar"
-      class="absolute inset-0 size-full object-cover object-[62%_center]"
+      class="absolute inset-0 z-0 size-full object-cover object-[62%_center]"
       fetchpriority="high"
     />
     <div
-      class="absolute inset-0 bg-[linear-gradient(90deg,rgba(6,30,24,.88)_0%,rgba(8,38,31,.68)_42%,rgba(8,38,31,.18)_76%),linear-gradient(0deg,rgba(5,25,20,.72)_0%,transparent_45%)]"
+      class="pointer-events-none absolute inset-0 z-[1] bg-[linear-gradient(90deg,rgba(6,30,24,.88)_0%,rgba(8,38,31,.68)_42%,rgba(8,38,31,.18)_76%),linear-gradient(0deg,rgba(5,25,20,.72)_0%,transparent_45%)]"
     />
-    <div class="absolute inset-0 bg-forest-950/10" />
+    <div
+      class="pointer-events-none absolute inset-0 z-[2] bg-forest-950/10"
+    />
 
     <ContainerLayout class="relative z-10">
       <div class="max-w-3xl pb-24 pt-28 sm:pb-28 lg:pb-24">
