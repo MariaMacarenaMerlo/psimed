@@ -22,8 +22,9 @@ const details = [
       Estamos para orientarte
     </h2>
     <p class="mt-6 max-w-xl text-base leading-8 text-white/65 sm:text-lg">
-      El primer paso puede generar dudas. Escribinos y nuestro equipo te ayudará
-      a encontrar la atención adecuada.
+      Si buscás atención de salud mental en Mar del Plata, escribinos. Nuestro
+      equipo te orientará para encontrar la especialidad y el profesional
+      adecuados.
     </p>
 
     <dl class="mt-10 grid gap-5 sm:grid-cols-2">

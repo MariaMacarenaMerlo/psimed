@@ -14,13 +14,14 @@ import { services } from "../../data/services";
     <ContainerLayout>
       <div v-reveal class="grid items-end gap-8 lg:grid-cols-[1fr_.72fr]">
         <SectionHeading
-          eyebrow="Áreas de atención"
-          title="Atención integral, en un mismo lugar"
+          eyebrow="Centro de salud mental en Mar del Plata"
+          title="Psicología, psiquiatría y psicopedagogía"
           heading-id="areas-title"
         />
         <p class="max-w-xl text-base leading-8 text-muted lg:justify-self-end">
-          Reunimos distintas especialidades para comprender cada consulta de
-          forma integral y ofrecer el acompañamiento más adecuado.
+          En nuestro centro de Mar del Plata reunimos distintas especialidades
+          para comprender cada consulta de forma integral y orientar el
+          acompañamiento más adecuado.
         </p>
       </div>
       <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">

@@ -33,18 +33,18 @@ import { siteConfig } from "../../config/site";
         <h1
           class="font-display text-5xl font-semibold leading-[0.97] tracking-[-0.035em] text-balance sm:text-7xl lg:text-[5.6rem]"
         >
-          Psicólogos y Psiquiatras en Mar del Plata
+          Psicólogos y psiquiatras en Mar del Plata
         </h1>
         <p
           class="mt-7 max-w-2xl text-base leading-8 text-white/76 sm:text-xl sm:leading-9"
         >
-          Atención profesional en psicología, psiquiatría y psicopedagogía, con
-          una orientación clara desde el primer encuentro.
+          Centro de salud mental con atención presencial en psicología,
+          psiquiatría y psicopedagogía, para niños, adolescentes y adultos.
         </p>
         <p
           class="mt-7 max-w-2xl text-base leading-8 text-white/76 sm:text-xl sm:leading-9"
         >
-          Un espacio para recobrar el bienestar.
+          Un espacio profesional para recibir orientación y cuidar tu bienestar.
         </p>
         <div class="mt-10 flex flex-col gap-4 sm:flex-row">
           <BaseButton :href="siteConfig.whatsappHref" external size="lg">

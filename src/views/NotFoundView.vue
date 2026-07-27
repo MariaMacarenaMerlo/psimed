@@ -1,5 +1,11 @@
 <script setup>
+import { onMounted } from 'vue'
 import BaseButton from '../components/base/BaseButton.vue'
+
+onMounted(() => {
+  document.title = 'Página no encontrada | PSIMED'
+  document.querySelector('meta[name="robots"]')?.setAttribute('content', 'noindex, follow')
+})
 </script>
 
 <template>

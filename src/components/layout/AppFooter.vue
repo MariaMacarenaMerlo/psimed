@@ -11,7 +11,7 @@ import { siteConfig } from '../../config/site'
       <div class="grid gap-12 border-b border-white/10 pb-12 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <a href="#inicio" class="font-display text-4xl font-semibold tracking-[0.08em]">PSIMED</a>
-          <p class="mt-5 max-w-sm leading-7 text-white/60">Un espacio profesional y cercano para acompañar tu salud mental.</p>
+          <p class="mt-5 max-w-sm leading-7 text-white/60">Centro de psicología, psiquiatría y psicopedagogía en Mar del Plata.</p>
         </div>
         <div>
           <p class="mb-5 text-xs font-semibold uppercase tracking-[0.2em] text-lime">Explorar</p>
@@ -24,7 +24,8 @@ import { siteConfig } from '../../config/site'
           <address class="flex flex-col gap-3 text-sm not-italic text-white/65">
             <span>{{ siteConfig.address }}</span>
             <span>{{ siteConfig.schedule }}</span>
-            <a :href="siteConfig.whatsappHref" target="_blank" rel="noopener noreferrer" class="w-fit hover:text-white">WhatsApp</a>
+            <a :href="`mailto:${siteConfig.email}`" class="w-fit hover:text-white">{{ siteConfig.email }}</a>
+            <a :href="siteConfig.whatsappHref" target="_blank" rel="noopener noreferrer" class="w-fit hover:text-white">Solicitar turno por WhatsApp</a>
           </address>
         </div>
       </div>

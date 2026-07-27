@@ -8,16 +8,16 @@ import {
 export const services = [
   {
     id: "psiquiatria",
-    title: "Psiquiatría",
+    title: "Psiquiatría en Mar del Plata",
     description:
-      "Evaluación, diagnóstico y seguimiento médico con una mirada integral y personalizada.",
+      "Evaluación, diagnóstico y seguimiento médico presencial con una mirada integral y personalizada.",
     icon: Brain,
   },
   {
     id: "psicologia",
-    title: "Psicología",
+    title: "Psicología en Mar del Plata",
     description:
-      "Un espacio de escucha y acompañamiento para atravesar procesos emocionales y vitales.",
+      "Un espacio de escucha y acompañamiento para niños, adolescentes y adultos.",
     icon: HeartHandshake,
   },
   {

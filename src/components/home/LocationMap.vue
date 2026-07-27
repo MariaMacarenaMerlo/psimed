@@ -11,7 +11,7 @@ import { siteConfig } from '../../config/site'
     <div class="absolute inset-0 grid place-items-center">
       <div class="text-center">
         <span class="mx-auto grid size-16 place-items-center rounded-full bg-forest-900 text-lime shadow-xl"><MapPin :size="28" aria-hidden="true" /></span>
-        <p class="mt-4 font-display text-2xl font-semibold text-forest-950">Mar del Plata</p>
+        <p class="mt-4 font-display text-2xl font-semibold text-forest-950">{{ siteConfig.address }}</p>
         <p class="mt-1 text-sm text-muted">Buenos Aires, Argentina</p>
       </div>
     </div>
